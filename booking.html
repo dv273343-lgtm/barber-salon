@@ -1,0 +1,91 @@
+booking.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - The Barber Beauty Studio & Academy</title>
+    <meta name="description" content="Book your luxury beauty appointment at The Barber Beauty Studio & Academy in Rewari, Haryana. Easy online booking via WhatsApp.">
+    <meta name="keywords" content="book appointment, salon booking, women's beauty, Rewari">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">The Barber Beauty Studio & Academy</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="booking.html">Book Appointment</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <h1>Book Your Appointment</h1>
+            <p>Fill in the details below to schedule your luxury beauty service. We'll confirm via WhatsApp.</p>
+            <form id="booking-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <select id="service" required>
+                    <option value="">Select Service</option>
+                    <option>Girls Haircut & Hair Styling</option>
+                    <option>Hair Spa & Hair Treatments</option>
+                    <option>Hair Color & Highlights</option>
+                    <option>Bridal Makeup</option>
+                    <option>Party Makeup</option>
+                    <option>Skincare & Facial</option>
+                    <option>Beauty Academy Courses</option>
+                </select>
+                <input type="datetime-local" id="datetime" required>
+                <button type="submit" class="cta-button primary">Book via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Circular Rd, opp. R.B Yadav Hospital, near Virat Hospital, Madhu Vihar, Rewari, Haryana 123401</p>
+                    <p>Phone: <a href="tel:+919466988522">+91 94669 88522</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/919466988522">Chat Now</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; 2023 The Barber Beauty Studio & Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919466988522?text=Hello,%20I%20want%20to%20book%20an%20appointment%20at%20The%20Barber%20Beauty%20Studio%20&%20Academy." class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+        <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
